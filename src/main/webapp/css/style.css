@@ -1,0 +1,14 @@
+body {
+    background: #f4f7fb;
+    color: #1f2937;
+}
+.hero {
+    color: white;
+    background: linear-gradient(120deg, #173b72, #2877b8);
+}
+.card {
+    border-radius: 1rem;
+}
+.form-control {
+    padding: 0.7rem 0.8rem;
+}
