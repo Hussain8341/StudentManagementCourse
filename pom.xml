@@ -20,7 +20,7 @@
     <description>Beginner Spring Boot MVC project using JSP, Spring JDBC and H2</description>
 
     <properties>
-        <java.version>17</java.version>
+        <java.version>25</java.version>
     </properties>
 
     <dependencies>

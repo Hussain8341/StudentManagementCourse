@@ -4,7 +4,7 @@ A beginner-friendly Spring Boot MVC project using JSP, Spring JDBC (`JdbcTemplat
 
 ## Requirements
 
-- JDK 17 or later
+- JDK 25 or later
 - Maven 3.6+
 - VS Code (Extension Pack for Java recommended)
 
